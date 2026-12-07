@@ -44,12 +44,7 @@ const About = () => {
       className="relative w-[80vw] h-[calc(100vh-7rem)] mt-28 bg-white/30 backdrop-blur-md rounded-t-3xl shadow-lg p-8 flex flex-col"
     >
       <div className="absolute -right-10 top-40 sm:-right-24 sm:top-10 -translate-y-11 w-32 h-32 sm:w-60 sm:h-60">
-        <Image
-          src="/favicon.svg"
-          alt="Like Icon"
-          fill
-          className="drop-shadow-lg object-contain"
-        />
+        <Image src="/favicon.svg" alt="Logo" fill sizes="100vw" />
       </div>
 
       {/* Header */}

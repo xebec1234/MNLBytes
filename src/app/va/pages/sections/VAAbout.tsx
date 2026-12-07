@@ -38,7 +38,7 @@ const quickFacts = [
   {
     icon: Globe,
     label: "English proficiency",
-    value: "Bilingual",
+    value: "B2 (Upper-Intermediate)",
   },
   {
     icon: MessageCircle,

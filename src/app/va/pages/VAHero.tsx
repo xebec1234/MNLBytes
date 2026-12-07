@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 import VAAbout from "./sections/VAAbout";
 import VATools from "./sections/VATools";
+import VASkills from "./sections/VASkills";
 import Footer from "@/components/navigation/Footer";
 
 
@@ -19,7 +20,7 @@ function VAHero() {
   return (
     <div>
       <section
-        id="go"
+        id="va-go"
         className="relative flex flex-col gap-1.5 items-center justify-center min-h-screen text-center px-4 overflow-hidden"
       >
         {/* Background */}
@@ -144,6 +145,8 @@ function VAHero() {
       <VAAbout />
 
       <VATools />
+
+      <VASkills />
 
       {/* Contact */}
       <section id="contact" className="h-[50vh] bg-[#f2f1f3]">
